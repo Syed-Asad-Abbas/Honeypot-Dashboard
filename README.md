@@ -9,15 +9,42 @@ This project is a sophisticated Cyber Threat Intelligence dashboard that visuali
 
 The entire pipeline is custom-built to take raw system noise and convert it into actionable threat intelligence.
 
-```mermaid
-graph LR
-    A[Attacker] -->|RDP/Scan| B(Windows 10 Honeypot)
-    B -->|Generates| C{Windows Telemetry}
-    C -->|Sysmon Event ID 3| D[PowerShell Log Parser]
-    C -->|Security Event 4625| D
-    D -->|Extracts IPs| E[CSV Data Store]
-    E -->|Queries| F[GeoIP API]
-    F -->|Enriches with Coords| G[React Dashboard]
+```text
+Attacker (Internet)
+       |
+       | RDP/Scan
+       v
++-----------------------+
+| Windows 10 Honeypot   |
+| (Vulnerable VM)       |
++-----------------------+
+       |
+       | Generates Telemetry
+       v
++-----------------------+
+| Windows Event Logs    |
+| (Sysmon ID 3 & 4625)  |
++-----------------------+
+       |
+       | Powershell Script
+       v
++-----------------------+
+|   Log Parser          |
+| (Extracts IP & Port)  |
++-----------------------+
+       |
+       v
++-----------------------+      +------------------+
+|    CSV Data Store     | ---> |    GeoIP API     |
++-----------------------+      +------------------+
+       |                                |
+       | Enriched with                  | Returns Coords
+       | Lat/Long                       | & Country
+       v                                v
++--------------------------------------------------+
+|               React Dashboard                    |
+|          (World Map & Live Stats)                |
++--------------------------------------------------+
 ```
 
 ### 1. The Trap: Windows 10 Honeypot
