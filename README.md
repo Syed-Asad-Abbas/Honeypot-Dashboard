@@ -1,5 +1,8 @@
 # Honeypot Dashboard
 
+![Dashboard Preview](dashboard-preview.png)
+
+
 ## Overview
 This project is a cybersecurity dashboard designed to visualize real-time attack data captured from a honeypot. It provides a geographical representation of attacker origins and detailed metrics, allowing for the analysis of threats and patterns.
 
