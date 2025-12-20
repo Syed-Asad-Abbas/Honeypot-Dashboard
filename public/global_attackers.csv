@@ -1,0 +1,7 @@
+SourceIP,Country,City,Latitude,Longitude,ASN,ISP,AttackType
+45.83.193.21,Netherlands,Amsterdam,52.3676,4.9041,AS60781,WorldStream,RDP Brute Force
+185.225.73.44,Russia,Moscow,55.7558,37.6173,AS20473,Mail.ru,Full Compromise
+103.214.112.9,China,Shenzhen,22.5431,114.0579,AS4134,China Telecom,Credential Stuffing
+91.240.118.172,Germany,Berlin,52.52,13.405,AS24940,Hetzner,Brute Force
+62.210.125.88,France,Paris,48.8566,2.3522,AS12876,Scaleway,Malware Delivery
+185.220.101.1,Switzerland,Zurich,47.3769,8.5417,AS51852,Tor Network,Anonymized Attack

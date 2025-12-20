@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-neon-green font-mono overflow-hidden;
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, #0a0a0a 1px, transparent 1px),
+      linear-gradient(to bottom, #0a0a0a 1px, transparent 1px);
+  }
+}
+
+@layer components {
+  .cyber-card {
+    @apply bg-cyber-dark border border-neon-green/30 p-6 rounded-sm backdrop-blur-sm relative;
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.05);
+  }
+
+  .cyber-card::before {
+    content: '';
+    @apply absolute top-0 left-0 w-2 h-2 border-t-2 border-l-2 border-neon-green -translate-x-px -translate-y-px;
+  }
+
+  .cyber-card::after {
+    content: '';
+    @apply absolute bottom-0 right-0 w-2 h-2 border-b-2 border-r-2 border-neon-green translate-x-px translate-y-px;
+  }
+
+  .cyber-btn {
+    @apply px-4 py-2 border border-neon-green text-neon-green hover:bg-neon-green hover:text-black transition-all duration-200 uppercase tracking-widest text-xs font-bold;
+    box-shadow: 0 0 5px rgba(0, 255, 65, 0.2);
+  }
+
+  .cyber-input {
+    @apply bg-black border border-neon-green/50 text-neon-green px-4 py-2 focus:outline-none focus:border-neon-green focus:ring-1 focus:ring-neon-green placeholder-neon-green/30;
+  }
+
+  .animate-ping {
+    animation: ping 1s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  @keyframes ping {
+
+    75%,
+    100% {
+      transform: scale(2);
+      opacity: 0;
+    }
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff41;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00cc33;
+}

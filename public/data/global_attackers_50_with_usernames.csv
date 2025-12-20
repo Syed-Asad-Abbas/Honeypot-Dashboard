@@ -1,0 +1,51 @@
+SourceIP,Country,City,Latitude,Longitude,ASN,ISP,AttackType,MostCommonUsername
+23.129.64.18,USA,Ashburn,39.0438,-77.4874,AS14618,"Amazon.com, Inc.",RDP Brute Force,administrator
+34.118.220.91,USA,Los Angeles,34.0522,-118.2437,AS15169,Google LLC,Port Scanning,admin
+45.33.2.78,USA,Newark,40.7357,-74.1724,AS63949,Akamai/Linode,Credential Stuffing,test
+64.233.190.11,USA,Mountain View,37.3861,-122.0839,AS15169,Google LLC,Recon,guest
+138.197.12.144,Canada,Toronto,43.6532,-79.3832,AS14061,"DigitalOcean, LLC",RDP Brute Force,administrator
+170.81.38.203,Brazil,São Paulo,-23.5505,-46.6333,AS28573,Vivo,RDP Brute Force,admin
+190.214.7.56,Mexico,Mexico City,19.4326,-99.1332,AS28513,Telmex,Port Scanning,root
+181.214.29.199,Argentina,Buenos Aires,-34.6037,-58.3816,AS7303,Telecom Argentina,RDP Brute Force,administrator
+200.108.142.77,Chile,Santiago,-33.4489,-70.6693,AS27651,Entel,Credential Stuffing,support
+154.16.171.33,USA,New York,40.7128,-74.006,AS174,Cogent,Recon,admin
+45.83.193.21,Netherlands,Amsterdam,52.3676,4.9041,AS60781,WorldStream,RDP Brute Force,administrator
+89.248.165.12,UK,London,51.5074,-0.1278,AS9009,M247,Port Scanning,admin
+185.225.73.44,Russia,Moscow,55.7558,37.6173,AS20473,Mail.ru,Full Compromise,administrator
+91.240.118.172,Germany,Berlin,52.52,13.405,AS24940,Hetzner,RDP Brute Force,administrator
+62.210.125.88,France,Paris,48.8566,2.3522,AS12876,Scaleway,Malware Delivery,administrator
+213.32.14.7,France,Paris,48.8566,2.3522,AS12876,Online.net,Recon,admin
+194.87.236.18,Poland,Warsaw,52.2297,21.0122,AS48282,NetAssist,RDP Brute Force,admin
+31.131.18.77,Turkey,Istanbul,41.0082,28.9784,AS9121,Turk Telekom,Credential Stuffing,administrator
+185.156.73.19,Ukraine,Kyiv,50.4501,30.5234,AS58061,ServerUA,RDP Brute Force,administrator
+185.220.101.1,Switzerland,Zurich,47.3769,8.5417,AS51852,Tor Network,Anonymized Attack,administrator
+80.78.28.149,Spain,Madrid,40.4168,-3.7038,AS3352,Telefónica,Port Scanning,admin
+46.101.76.119,UK,Manchester,53.4808,-2.2426,AS14061,"DigitalOcean, LLC",RDP Brute Force,administrator
+5.188.206.12,Netherlands,Rotterdam,51.9244,4.4777,AS39351,EServer,Credential Stuffing,test
+94.103.82.61,Italy,Milan,45.4642,9.19,AS12874,Fastweb,Recon,admin
+185.65.134.201,Sweden,Stockholm,59.3293,18.0686,AS12552,IP-Only,RDP Brute Force,administrator
+102.165.53.44,Nigeria,Lagos,6.5244,3.3792,AS29465,MainOne,RDP Brute Force,administrator
+41.223.54.98,Egypt,Cairo,30.0444,31.2357,AS8452,TE Data,Port Scanning,admin
+197.231.221.9,Kenya,Nairobi,-1.2921,36.8219,AS12456,AccessKenya,Recon,guest
+154.73.38.56,South Africa,Johannesburg,-26.2041,28.0473,AS2018,Telkom SA,Credential Stuffing,support
+196.41.99.77,Morocco,Casablanca,33.5731,-7.5898,AS36947,Maroc Telecom,RDP Brute Force,administrator
+105.112.83.19,Ghana,Accra,5.6037,-0.187,AS37084,Vodafone Ghana,Port Scanning,admin
+41.78.74.210,Tunisia,Tunis,36.8065,10.1815,AS2609,Tunisie Telecom,Recon,test
+156.0.232.55,Ethiopia,Addis Ababa,8.9806,38.7578,AS24757,Ethio Telecom,RDP Brute Force,administrator
+39.99.132.45,China,Beijing,39.9042,116.4074,AS4837,China Unicom,Port Scanning,root
+103.214.112.9,China,Shenzhen,22.5431,114.0579,AS4134,China Telecom,Credential Stuffing,admin
+139.99.25.14,Singapore,Singapore,1.3521,103.8198,AS14061,"DigitalOcean, LLC",Recon,test
+43.255.190.88,India,Mumbai,19.076,72.8777,AS55836,Reliance Jio,RDP Brute Force,administrator
+103.82.52.120,India,Delhi,28.6139,77.209,AS24560,Bharti Airtel,Credential Stuffing,admin
+101.99.93.18,Japan,Tokyo,35.6762,139.6503,AS2516,KDDI,Port Scanning,administrator
+175.45.176.88,South Korea,Seoul,37.5665,126.978,AS4766,Korea Telecom,Recon,admin
+5.195.0.77,UAE,Dubai,25.2048,55.2708,AS16276,OVHcloud,RDP Brute Force,administrator
+2.189.59.144,Iran,Tehran,35.6892,51.389,AS16322,Pars Online,Credential Stuffing,administrator
+109.70.100.77,Israel,Tel Aviv,32.0853,34.7818,AS8551,Bezeq,Recon,admin
+103.21.244.18,Indonesia,Jakarta,-6.2088,106.8456,AS17974,Telkom Indonesia,RDP Brute Force,administrator
+27.124.84.199,Thailand,Bangkok,13.7563,100.5018,AS132372,True Internet,Port Scanning,admin
+58.71.214.90,Vietnam,Hanoi,21.0278,105.8342,AS7552,Viettel,Credential Stuffing,test
+119.82.120.18,Philippines,Manila,14.5995,120.9842,AS9299,PLDT,Recon,guest
+112.198.68.44,Pakistan,Karachi,24.8607,67.0011,AS59257,PTCL,RDP Brute Force,administrator
+103.151.41.210,Pakistan,Islamabad,33.6844,73.0479,AS38264,Nayatel,Credential Stuffing,admin
+110.39.70.55,Pakistan,Lahore,31.5204,74.3587,AS17557,Cybernet,Recon,support
