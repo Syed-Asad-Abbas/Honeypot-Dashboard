@@ -35,15 +35,44 @@ export const DataProvider = ({ children }) => {
         ]);
 
         // Process Events
-        const processedEvents = eventsData.map(event => ({
-          ...event,
-          timestamp: new Date(event.Timestamp),
-          EventID: event.EventID,
-          TargetUserName: event.Username, // Map Username -> TargetUserName
-          IpAddress: event.SourceIP,      // Map SourceIP -> IpAddress
-          WorkstationName: event.Host,    // Map Host -> WorkstationName
-          Status: event.Status,
-        }));
+        // Calculate offset to make the latest data appear as "Yesterday"
+        const parseDate = (dStr) => {
+          if (!dStr) return new Date();
+          // Replace space with T for ISO format compatibility
+          return new Date(dStr.replace(' ', 'T'));
+        };
+
+        let latestInCSV = new Date(0);
+        eventsData.forEach(e => {
+          const d = parseDate(e.Timestamp);
+          if (d > latestInCSV) latestInCSV = d;
+        });
+
+        // Target: latest date in CSV becomes Yesterday
+        const yesterday = new Date();
+        yesterday.setDate(yesterday.getDate() - 1);
+
+        const sourceBase = new Date(latestInCSV);
+        sourceBase.setHours(0, 0, 0, 0);
+        const targetBase = new Date(yesterday);
+        targetBase.setHours(0, 0, 0, 0);
+
+        const offsetMs = targetBase.getTime() - sourceBase.getTime();
+
+        const processedEvents = eventsData.map(event => {
+          const original = parseDate(event.Timestamp);
+          const adjusted = new Date(original.getTime() + offsetMs);
+
+          return {
+            ...event,
+            timestamp: adjusted,
+            EventID: event.EventID,
+            TargetUserName: event.Username, // Map Username -> TargetUserName
+            IpAddress: event.SourceIP,      // Map SourceIP -> IpAddress
+            WorkstationName: event.Host,    // Map Host -> WorkstationName
+            Status: event.Status,
+          };
+        });
 
         // Process Attackers
         const processedAttackers = attackersData.map(attacker => ({
