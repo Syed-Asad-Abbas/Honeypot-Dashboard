@@ -4,7 +4,7 @@ import Layout from './components/Layout';
 import Overview from './components/Overview';
 import AttackTimeline from './components/AttackTimeline';
 import AttackDistribution from './components/AttackDistribution';
-import WorldMap from './components/WorldMap';
+import CartoWorldMap from './components/CartoWorldMap';
 import LogTable from './components/LogTable';
 
 const DashboardContent = ({ activeTab }) => {
@@ -18,14 +18,14 @@ const DashboardContent = ({ activeTab }) => {
             <AttackTimeline />
           </div>
           <div className="w-full">
-            <WorldMap />
+            <CartoWorldMap />
           </div>
         </div>
       );
     case 'timeline':
       return <AttackTimeline />;
     case 'map':
-      return <WorldMap className="h-[calc(100vh-140px)]" />;
+      return <CartoWorldMap className="h-[calc(100vh-140px)]" />;
     case 'logs':
       return <LogTable />;
     default:

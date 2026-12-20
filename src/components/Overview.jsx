@@ -2,7 +2,9 @@ import React, { useMemo } from 'react';
 import { ShieldAlert, ShieldCheck, Terminal, AlertTriangle } from 'lucide-react';
 import { useData } from '../contexts/DataContext';
 
-const MetricCard = ({ title, value, icon: Icon, colorClass, borderColorClass }) => (
+const MetricCard = ({ title, value, icon, colorClass, borderColorClass }) => {
+    const Icon = icon;
+    return (
     <div className={`cyber-card flex items-center justify-between group hover:bg-opacity-80 transition-all duration-300 ${borderColorClass}`}>
         <div>
             <h3 className="text-neon-dim text-xs tracking-widest uppercase mb-2 font-bold">{title}</h3>
@@ -15,6 +17,7 @@ const MetricCard = ({ title, value, icon: Icon, colorClass, borderColorClass }) 
         </div>
     </div>
 );
+};
 
 const Overview = () => {
     const { events, loading } = useData();

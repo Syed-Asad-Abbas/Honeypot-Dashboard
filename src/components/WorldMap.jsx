@@ -4,6 +4,7 @@ import 'leaflet/dist/leaflet.css';
 import { useData } from '../contexts/DataContext';
 import L from 'leaflet';
 import '../index.css';
+import { CARTO_TILE_URL } from '../config/mapApi';
 
 // Fix Leaflet Icons
 import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png';
@@ -32,7 +33,7 @@ const AttackLayer = ({ attackers, honeypotLoc }) => {
                     .filter(a => a.latitude && a.longitude && !isNaN(a.latitude))
                     .map((a, i) => {
                         const from = map.latLngToContainerPoint([parseFloat(a.latitude), parseFloat(a.longitude)]);
-                        return { id: i, from, to: target, color: '#00ff41' };
+                        return { id: i, from, to: target, color: '#00ff41', duration: `${(i % 5) * 0.5 + 1.5}s` };
                     });
                 setLines(newLines);
             } catch (e) {
@@ -64,7 +65,7 @@ const AttackLayer = ({ attackers, honeypotLoc }) => {
                     />
                     <circle r="3" fill="#fff">
                         <animateMotion
-                            dur={`${Math.random() * 2 + 1}s`}
+                            dur={line.duration}
                             repeatCount="indefinite"
                             path={`M${line.from.x},${line.from.y} Q ${(line.from.x + line.to.x) / 2} ${(line.from.y + line.to.y) / 2 - 100} ${line.to.x},${line.to.y}`}
                         />
@@ -114,8 +115,8 @@ const WorldMap = ({ className = "h-[500px]" }) => {
                 zoomControl={false}
             >
                 <TileLayer
-                    attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-                    url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+                    attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+                    url={CARTO_TILE_URL}
                 />
 
                 {/* Attacker Markers */}
